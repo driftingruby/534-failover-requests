@@ -58,3 +58,5 @@ group :development do
   gem "web-console"
 end
 gem "hotwire-spark", group: :development
+
+gem "ruby-openai", "~> 8.3"
